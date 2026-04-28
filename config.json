@@ -1,0 +1,11 @@
+{
+    "packet_loss": 69,
+    "latency": 0,
+    "jitter": 2,
+    "corruption": 28,
+    "ip_filter": "",
+    "port": "80, 443",
+    "protocol": "UDP",
+    "direction": "\u0412\u0441\u0438\u0447\u043a\u0438 (In/Out)",
+    "interface": "\u0412\u0441\u0438\u0447\u043a\u0438 \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0438"
+}
